@@ -1,20 +1,13 @@
 <div align="center">
   <img src="./assets/lingesh-animated-banner.gif" width="100%">
 </div>
-
-## Hi there 👋
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=3500&pause=1800&color=00BCD4&center=true&vCenter=true&multiline=true&width=800&height=80&lines=Hi+there%2C+I'm+Lingesh!;Network+Security+%26+OT%2FICS+Cybersecurity" alt="Hi there, I'm Lingesh!">
+</div>
 
 <!--
 **lingesh-ot/lingesh-ot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=3500&pause=1800&color=00BCD4&center=true&vCenter=true&multiline=true&width=800&height=80&lines=Hi+there%2C+I'm+Lingesh!;Network+Security+%26+OT%2FICS+Cybersecurity" alt="Hi there, I'm Lingesh!">
+</div>
