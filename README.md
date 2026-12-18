@@ -31,7 +31,7 @@
  **Location** — Chennai, India
 
 📧 <a href="mailto:lingesh.infrasec@gmail.com">lingesh.infrasec@gmail.com</a> ·
-💼 <a href="https://www.linkedin.com/in/lingeshsecurity/">lingeshsecurity</a>
+💼 <a href="https://www.linkedin.com/in/lingeshsecurity/">LinkedIn</a>
 
 </div>
 
