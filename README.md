@@ -28,10 +28,10 @@
 
 ### 🤝 Connect With Me
 
-📍 **Location** — Chennai, India
+ **Location** — Chennai, India
 
-📧 <a href="mailto:lingesh.infrasec@gmail.com">Email Me</a> ·
-💼 <a href="https://www.linkedin.com/in/lingeshsecurity/">LinkedIn</a>
+📧 <a href="mailto:lingesh.infrasec@gmail.com">lingesh.infrasec@gmail.com</a> ·
+💼 <a href="https://www.linkedin.com/in/lingeshsecurity/">lingeshsecurity</a>
 
 </div>
 
