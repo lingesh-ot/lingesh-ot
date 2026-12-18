@@ -1,16 +1,14 @@
 <div align="center">
-  <img src="./assets/lingesh-animated-banner.gif" width="100%">
-</div>
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=3500&pause=1800&color=00BCD4&center=true&vCenter=true&multiline=true&width=800&height=80&lines=Hi+there%2C+I'm+Lingesh!;Network+Security+%26+OT%2FICS+Cybersecurity" alt="Hi there, I'm Lingesh!">
+  <img src="./assets/lingesh-animated-banner.gif" width="100%" alt="Lingesh OT Security Banner">
 </div>
 
-<!--
-**lingesh-ot/lingesh-ot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<br>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=3500&pause=1800&color=00BCD4&center=true&vCenter=true&multiline=true&width=800&height=80&lines=Hi+there%2C+I'm+Lingesh!;Network+Security+%26+OT%2FICS+Cybersecurity" alt="Hi there, I'm Lingesh!">
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&amp;weight=700&amp;size=24&amp;duration=3500&amp;pause=1800&amp;color=00BCD4&amp;center=true&amp;vCenter=true&amp;multiline=true&amp;width=800&amp;height=80&amp;lines=Hi+there%2C+I%27m+Lingesh!;Network+Security+%26+OT%2FICS+Cybersecurity" alt="Hi there, I'm Lingesh!">
 </div>
+
+---
 
 ### 👨‍💻 `PROFILE_DATA`
 
@@ -24,3 +22,11 @@
 | 🛠️ Tools | `Wireshark` · `Nmap` · `Burp Suite` · `Packet Tracer` · `OpenPLC` |
 | 💻 Languages | `Python` · `Bash` · `PowerShell` · `C` |
 | 🎯 Current Focus | `Securing PLC/SCADA environments and industrial networks` |
+
+---
+
+<div align="center">
+
+### 🛡️ Network Defense | OT Security | Industrial Cybersecurity
+
+</div>
