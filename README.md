@@ -22,7 +22,20 @@
 | 🛠️ Tools | `Wireshark` · `Nmap` · `Burp Suite` · `Packet Tracer` · `OpenPLC` |
 | 💻 Languages | `Python` · `Bash` · `PowerShell` · `C` |
 | 🎯 Current Focus | `Securing PLC/SCADA environments and industrial networks` |
+---
 
+<div align="center">
+
+### 🤝 Connect With Me
+
+📍 **Location** — Chennai, India
+
+📧 <a href="mailto:lingesh.infrasec@gmail.com">Email Me</a> ·
+💼 <a href="https://www.linkedin.com/in/lingeshsecurity/">LinkedIn</a>
+
+</div>
+
+---
 ---
 
 <div align="center">
