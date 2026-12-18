@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="./assets/lingesh-animated-banner.gif" width="100%">
+</div>
+
 ## Hi there 👋
 
 <!--
